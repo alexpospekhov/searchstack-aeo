@@ -1,8 +1,8 @@
 """cloro API provider.
 
 cloro returns parsed results from the consumer interfaces of ChatGPT,
-Google AI Mode, Gemini and Bing AI Mode, and Google results with the
-AI Overview.
+Google AI Mode, Gemini, Bing AI Mode and Meta AI, and Google results
+with the AI Overview.
 Docs: https://cloro.dev/docs?utm_source=searchstack-aeo&utm_medium=byok
 
 Key from `config.cloro.api_key` (env CLORO_API_KEY).
@@ -25,6 +25,7 @@ ENGINES = {
     "cloro-aimode": "aimode",
     "cloro-gemini": "gemini",
     "cloro-bing-aimode": "bing/aimode",
+    "cloro-meta-ai": "meta-ai",
 }
 
 
@@ -116,7 +117,7 @@ def parse_organic(result: dict[str, Any], domain: str) -> dict[str, Any]:
 def check_citation(config: Config, query_text: str, domain: str, *, engine: str) -> dict[str, object]:
     """Send a prompt to an AI engine through cloro; check whether *domain* is cited.
 
-    *engine* is "chatgpt", "aimode", "gemini" or "bing/aimode".
+    *engine* is "chatgpt", "aimode", "gemini", "bing/aimode" or "meta-ai".
 
     Returns:
         {"cited": bool, "text": str, "citations": list[str], "model": str, "error": str | None}

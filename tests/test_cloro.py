@@ -95,6 +95,26 @@ BING_AIMODE_RESULT = {
     },
 }
 
+# Built from the cloro API reference for Meta AI, not from a live response.
+META_AI_RESULT = {
+    "success": True,
+    "result": {
+        "text": "Popular options include Acme Rank and Rival Track.",
+        "sources": [
+            {"position": 1, "label": "Acme Rank", "url": "https://mysaas.com/rank-tracker/"},
+        ],
+        "citationPills": [
+            {
+                "position": 1,
+                "label": "Acme Rank",
+                "url": "https://mysaas.com/rank-tracker/",
+                "domain": "mysaas.com",
+                "citationPillId": 1,
+            },
+        ],
+    },
+}
+
 BAD_KEY = {
     "success": False,
     "error": {"code": "INVALID_API_KEY_FORMAT", "message": "Invalid API key format"},
@@ -145,6 +165,15 @@ class TestCloroProvider(unittest.TestCase):
         self.assertTrue(result["cited"])
         self.assertEqual(result["citations"], ["https://runninggearlab.com/best-running-shoes-under-150/"])
         self.assertEqual(result["model"], "cloro/bing/aimode")
+
+    def test_check_citation_meta_ai(self):
+        with patch("requests.post", return_value=_resp(META_AI_RESULT)) as post:
+            result = cloro.check_citation(_config(), "rank tracker tools", "mysaas.com", engine="meta-ai")
+        self.assertEqual(post.call_args.args[0], "https://api.cloro.dev/v1/monitor/meta-ai")
+        self.assertEqual(post.call_args.kwargs["json"], {"prompt": "rank tracker tools", "country": "US"})
+        self.assertTrue(result["cited"])
+        self.assertEqual(result["citations"], ["https://mysaas.com/rank-tracker/"])
+        self.assertEqual(result["model"], "cloro/meta-ai")
 
     def test_error_body_is_reported(self):
         with patch("requests.post", return_value=_resp(BAD_KEY, status=401)):
@@ -212,6 +241,14 @@ class TestCloroCommands(unittest.TestCase):
             result = ai._check_provider("cloro-bing-aimode", ["best running shoes"], _config())
         self.assertEqual(post.call_args.args[0], "https://api.cloro.dev/v1/monitor/bing/aimode")
         self.assertEqual(result["cited"], 0)
+        self.assertEqual(result["total"], 1)
+
+    def test_ai_cloro_meta_ai_provider(self):
+        with patch("requests.post", return_value=_resp(META_AI_RESULT)) as post, \
+                patch("sys.stdout", io.StringIO()):
+            result = ai._check_provider("cloro-meta-ai", ["rank tracker tools"], _config())
+        self.assertEqual(post.call_args.args[0], "https://api.cloro.dev/v1/monitor/meta-ai")
+        self.assertEqual(result["cited"], 1)
         self.assertEqual(result["total"], 1)
 
 

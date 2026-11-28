@@ -9,7 +9,7 @@ from searchstack.config import Config
 
 PROVIDERS = (
     "chatgpt", "perplexity", "claude", "grok", "gemini", "ollama",
-    "cloro-chatgpt", "cloro-aimode", "cloro-gemini", "cloro-bing-aimode",
+    "cloro-chatgpt", "cloro-aimode", "cloro-gemini", "cloro-bing-aimode", "cloro-meta-ai",
 )
 
 
@@ -185,6 +185,7 @@ def run(config: Config, *args: str) -> None:
             "cloro-aimode": "Google AI Mode (cloro)",
             "cloro-gemini": "Gemini web app (cloro)",
             "cloro-bing-aimode": "Bing AI Mode (cloro)",
+            "cloro-meta-ai": "Meta AI (cloro)",
         }.get(provider, provider)
 
         print(f"  {label}:")
