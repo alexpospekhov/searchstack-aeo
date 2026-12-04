@@ -22,7 +22,7 @@ Step-by-step instructions for connecting every external service that searchstack
 | 10 | [Bing Webmaster](#10-bing-webmaster-tools) | Recommended | Free | `[bing]` | `BING_WEBMASTER_API_KEY` | `bing`, `backlinks` |
 | 11 | [IndexNow](#11-indexnow) | Recommended | Free | `[indexnow]` | — | `indexnow` |
 | 12 | [Google Ads Keyword Planner](#12-google-ads-keyword-planner-optional) | Optional | Free (needs Ads account) | `[google_ads]` | `GOOGLE_ADS_DEVELOPER_TOKEN` | `audit` (volume data) |
-| 13 | [cloro](#11-cloro-optional) | Optional | Free 500 credits/mo, then paid plans | `[cloro]` | `CLORO_API_KEY` | `ai cloro-chatgpt`, `ai cloro-aimode`, `ai cloro-gemini`, `ai cloro-bing-aimode`, `ai cloro-meta-ai`, `geo` (without DataForSEO) |
+| 13 | [cloro](#11-cloro-optional) | Optional | Up to 3,000 free credits/mo, then paid plans | `[cloro]` | `CLORO_API_KEY` | `ai cloro-chatgpt`, `ai cloro-aimode`, `ai cloro-gemini`, `ai cloro-bing-aimode`, `ai cloro-meta-ai`, `geo` (without DataForSEO) |
 
 Every key goes into **one of two places:**
 
@@ -539,7 +539,7 @@ export GOOGLE_ADS_DEVELOPER_TOKEN="your-dev-token"
 
 **What it gives you:** The answers that the ChatGPT, Google AI Mode, Gemini, Bing AI Mode and Meta AI web apps show to users, with the source URLs they cite. The model APIs in sections 3 to 6 do not return these answers. cloro also returns Google results with the AI Overview, which `geo` uses when DataForSEO is not configured.
 
-**Cost:** Credits per request: ChatGPT 7, AI Mode 6, Gemini 6, Bing AI Mode 6, Meta AI 6, Google with AI Overview 7. The free plan has 500 credits a month. See [cloro.dev/pricing](https://cloro.dev/pricing?utm_source=searchstack-aeo&utm_medium=byok).
+**Cost:** Credits per request: ChatGPT 7, AI Mode 6, Gemini 6, Bing AI Mode 6, Meta AI 6, Google with AI Overview 7. The free plan has up to 3,000 free credits a month. See [cloro.dev/pricing](https://cloro.dev/pricing?utm_source=searchstack-aeo&utm_medium=byok).
 
 ### Step 1: Get API key
 
