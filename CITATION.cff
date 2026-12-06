@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "searchstack-aeo: Open-Source AEO, GEO, and SEO Diagnostic CLI"
+message: "If you use searchstack-aeo in your workflows or evaluation, please cite this software release."
+type: software
+authors:
+  - given-names: Alex
+    family-names: Pospekhov
+    orcid: "https://orcid.org/0009-0006-0382-4576"
+repository-code: "https://github.com/alexpospekhov/searchstack-aeo"
+license: MIT
+version: "1.0.1"
+date-released: "2026-12-06"
+keywords:
+  - aeo
+  - geo
+  - seo
+  - ai-search
+  - llms-txt
+  - knowledge-graph
+  - wikidata
+  - cli
