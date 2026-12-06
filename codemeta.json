@@ -1,0 +1,32 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "searchstack-aeo",
+  "description": "Open-source AEO, GEO, and SEO CLI tracking AI citations, Knowledge Graph and Wikidata entity corroboration, JSON-LD schema integrity, and llms.txt readiness.",
+  "codeRepository": "https://github.com/alexpospekhov/searchstack-aeo",
+  "url": "https://github.com/alexpospekhov/searchstack-aeo",
+  "version": "1.0.1",
+  "datePublished": "2026-12-06",
+  "license": "https://spdx.org/licenses/MIT",
+  "programmingLanguage": [
+    "Python"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-0382-4576",
+      "givenName": "Alex",
+      "familyName": "Pospekhov",
+      "url": "https://alexpospekhov.com"
+    }
+  ],
+  "keywords": [
+    "aeo",
+    "geo",
+    "seo",
+    "ai-search",
+    "llms-txt",
+    "wikidata",
+    "knowledge-graph"
+  ]
+}
