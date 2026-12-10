@@ -3,7 +3,7 @@
 cloro returns parsed results from the consumer interfaces of ChatGPT,
 Google AI Mode, Gemini, Bing AI Mode and Meta AI, and Google results
 with the AI Overview.
-Docs: https://cloro.dev/docs?utm_source=searchstack-aeo&utm_medium=byok
+Docs: https://cloro.com/docs?utm_source=searchstack-aeo&utm_medium=byok
 
 Key from `config.cloro.api_key` (env CLORO_API_KEY).
 """

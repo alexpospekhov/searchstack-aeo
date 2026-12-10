@@ -539,11 +539,11 @@ export GOOGLE_ADS_DEVELOPER_TOKEN="your-dev-token"
 
 **What it gives you:** The answers that the ChatGPT, Google AI Mode, Gemini, Bing AI Mode and Meta AI web apps show to users, with the source URLs they cite. The model APIs in sections 3 to 6 do not return these answers. cloro also returns Google results with the AI Overview, which `geo` uses when DataForSEO is not configured.
 
-**Cost:** Credits per request: ChatGPT 7, AI Mode 6, Gemini 6, Bing AI Mode 6, Meta AI 6, Google with AI Overview 7. The free plan has up to 3,000 free credits a month. See [cloro.dev/pricing](https://cloro.dev/pricing?utm_source=searchstack-aeo&utm_medium=byok).
+**Cost:** Credits per request: ChatGPT 7, AI Mode 6, Gemini 6, Bing AI Mode 6, Meta AI 6, Google with AI Overview 7. The free plan has up to 3,000 free credits a month. See [cloro.com/pricing](https://cloro.com/pricing?utm_source=searchstack-aeo&utm_medium=byok).
 
 ### Step 1: Get API key
 
-1. Go to **[dashboard.cloro.dev/api-keys](https://dashboard.cloro.dev/api-keys?utm_source=searchstack-aeo&utm_medium=byok)**
+1. Go to **[dashboard.cloro.com/api-keys](https://dashboard.cloro.com/api-keys?utm_source=searchstack-aeo&utm_medium=byok)**
 2. Sign in (or create account)
 3. Create a key and copy it
 
